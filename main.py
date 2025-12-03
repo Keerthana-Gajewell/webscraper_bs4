@@ -36,5 +36,4 @@ def run_scraper(max_pages=None, delay=1.0, save_mysql=False, save_mongo=False):
         save_to_mongo(all_data)
 
 if __name__ == '__main__':
-    # Example: scrape first 3 pages and save to MongoDB as well
-    run_scraper(max_pages=3, delay=1.0, save_mysql=False, save_mongo=False)
+  run_scraper(max_pages=3, delay=1.0, save_mysql=False, save_mongo=False)

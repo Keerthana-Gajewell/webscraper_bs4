@@ -1,10 +1,4 @@
 # Webscraper Project (BeautifulSoup)
-A full, beginner-friendly web scraping project with:
-- Multi-page scraping (quotes.toscrape.com example)
-- Save output to CSV/JSON
-- Optional storage to MySQL and MongoDB
-- GitHub-ready structure
-- Instructions to run and deploy
 
 ## Structure
 ```
@@ -57,7 +51,3 @@ The scraper follows pagination on `https://quotes.toscrape.com/` and collects qu
 ### MongoDB
 - Update `config/settings.py` with MongoDB connection string.
 - Use `save_to_mongo` in `scraper/db_mongo.py`.
-
-## Notes
-- This project is educational. Respect websites' robots.txt and terms of service.
-- Use rate limiting, proper headers and politeness for real scraping tasks.
